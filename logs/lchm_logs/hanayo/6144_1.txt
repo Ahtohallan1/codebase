@@ -1,0 +1,364 @@
+W0328 10:50:27.800000 182782 torch/distributed/run.py:766] 
+W0328 10:50:27.800000 182782 torch/distributed/run.py:766] *****************************************
+W0328 10:50:27.800000 182782 torch/distributed/run.py:766] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0328 10:50:27.800000 182782 torch/distributed/run.py:766] *****************************************
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:278: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:294: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:389: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:429: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @custom_bwd
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+rank 12 gpu 4 Setting affinity to [32, 33, 34, 35, 36, 37, 38, 39, 96, 97, 98, 99, 100, 101, 102, 103]
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+rank 14 gpu 6 Setting affinity to [48, 49, 50, 51, 52, 53, 54, 55, 112, 113, 114, 115, 116, 117, 118, 119]
+/usr/local/lib/python3.12/dist-packages/modelopt/torch/utils/import_utils.py:32: UserWarning: Failed to import apex plugin due to: AttributeError("module 'transformers.modeling_utils' has no attribute 'Conv1D'"). You may ignore this warning if you do not need this plugin.
+  warnings.warn(
+rank 13 gpu 5 Setting affinity to [40, 41, 42, 43, 44, 45, 46, 47, 104, 105, 106, 107, 108, 109, 110, 111]
+rank 11 gpu 3 Setting affinity to [24, 25, 26, 27, 28, 29, 30, 31, 88, 89, 90, 91, 92, 93, 94, 95]
+rank 8 gpu 0 Setting affinity to [0, 1, 2, 3, 4, 5, 6, 7, 64, 65, 66, 67, 68, 69, 70, 71]
+rank 15 gpu 7 Setting affinity to [56, 57, 58, 59, 60, 61, 62, 63, 120, 121, 122, 123, 124, 125, 126, 127]
+rank 10 gpu 2 Setting affinity to [16, 17, 18, 19, 20, 21, 22, 23, 80, 81, 82, 83, 84, 85, 86, 87]
+rank 9 gpu 1 Setting affinity to [8, 9, 10, 11, 12, 13, 14, 15, 72, 73, 74, 75, 76, 77, 78, 79]
+[rank12]:[W328 10:50:36.474789755 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 12]  using GPU 4 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank10]:[W328 10:50:36.474954991 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 10]  using GPU 2 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank14]:[W328 10:50:36.475052383 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 14]  using GPU 6 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank11]:[W328 10:50:36.592596273 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 11]  using GPU 3 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank13]:[W328 10:50:36.592718104 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 13]  using GPU 5 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank9]:[W328 10:50:36.593012452 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 9]  using GPU 1 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank15]:[W328 10:50:36.595096648 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 15]  using GPU 7 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank8]:[W328 10:50:36.736406074 ProcessGroupNCCL.cpp:4751] [PG ID 0 PG GUID 0 Rank 8]  using GPU 0 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank13]:[W328 10:50:37.358577743 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank9]:[W328 10:50:37.358587972 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank15]:[W328 10:50:37.358593699 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank8]:[W328 10:50:37.358626093 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank11]:[W328 10:50:37.358637005 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank10]:[W328 10:50:37.358661830 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank12]:[W328 10:50:37.358664581 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+[rank14]:[W328 10:50:37.358683296 init.cpp:767] Warning: nvfuser is no longer supported in torch script, use _jit_set_nvfuser_enabled is deprecated and a no-op (function operator())
+num layers on rank 10: 4 offset: 4
+num layers on rank 12: 4 offset: 4
+num layers on rank 11: 4 offset: 4
+num layers on rank 14: 4 offset: 4
+num layers on rank 8: 4 offset: 4
+num layers on rank 13: 4 offset: 4
+num layers on rank 15: 4 offset: 4
+num layers on rank 9: 4 offset: 4
+num layers on rank 10: 4 offset: 24
+num layers on rank 12: 4 offset: 24
+num layers on rank 11: 4 offset: 24
+num layers on rank 14: 4 offset: 24
+num layers on rank 13: 4 offset: 24
+num layers on rank 8: 4 offset: 24
+num layers on rank 15: 4 offset: 24
+num layers on rank 9: 4 offset: 24
+ > number of parameters on (tensor, pipeline) model parallel rank (0, 1): 872751104
+ > number of parameters on (tensor, pipeline) model parallel rank (1, 1): 872751104
+INFO:megatron.core.distributed.param_and_grad_buffer:Number of buckets for gradient all-reduce / reduce-scatter: 1
+Params for bucket 1 (436375552 elements):
+	module.language_model.encoder.layers.3.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.3.post_attention_norm.weight
+	module.language_model.encoder.layers.2.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.2.post_attention_norm.bias
+	module.language_model.encoder.layers.1.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.1.post_attention_norm.bias
+	module.language_model.encoder.layers.3.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.2.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.2.self_attention.dense.weight
+	module.language_model.encoder.layers.2.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.1.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.1.self_attention.dense.weight
+	module.language_model.encoder.layers.1.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.0.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.0.input_norm.bias
+	module.language_model.encoder.layers.3.input_norm.weight
+	module.language_model.encoder.layers.2.input_norm.bias
+	module.language_model.encoder.layers.1.input_norm.bias
+	module.language_model.encoder.layers.0.post_attention_norm.bias
+	module.language_model.encoder.layers.3.self_attention.dense.bias
+	module.language_model.encoder.layers.3.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.2.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.2.post_attention_norm.weight
+	module.language_model.encoder.layers.1.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.1.post_attention_norm.weight
+	module.language_model.encoder.layers.2.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.1.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.0.post_attention_norm.weight
+	module.language_model.encoder.layers.0.self_attention.dense.weight
+	module.language_model.encoder.layers.3.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.3.post_attention_norm.bias
+	module.language_model.encoder.layers.1.input_norm.weight
+	module.language_model.encoder.layers.0.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.3.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.3.self_attention.dense.weight
+	module.language_model.encoder.layers.3.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.2.self_attention.dense.bias
+	module.language_model.encoder.layers.2.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.2.input_norm.weight
+	module.language_model.encoder.layers.1.self_attention.dense.bias
+	module.language_model.encoder.layers.1.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.0.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.0.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.3.input_norm.bias
+	module.language_model.encoder.layers.0.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.0.self_attention.dense.bias
+	module.language_model.encoder.layers.0.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.0.input_norm.weight
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+INFO:megatron.core.distributed.param_and_grad_buffer:Number of buckets for gradient all-reduce / reduce-scatter: 1
+Params for bucket 1 (436375552 elements):
+	module.language_model.encoder.layers.3.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.3.post_attention_norm.weight
+	module.language_model.encoder.layers.2.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.2.post_attention_norm.bias
+	module.language_model.encoder.layers.1.input_norm.bias
+	module.language_model.encoder.layers.3.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.2.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.2.self_attention.dense.weight
+	module.language_model.encoder.layers.2.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.1.self_attention.dense.bias
+	module.language_model.encoder.layers.1.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.0.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.0.post_attention_norm.bias
+	module.language_model.encoder.layers.3.input_norm.weight
+	module.language_model.encoder.layers.2.input_norm.bias
+	module.language_model.encoder.layers.0.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.0.self_attention.dense.weight
+	module.language_model.encoder.layers.0.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.3.self_attention.dense.bias
+	module.language_model.encoder.layers.3.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.2.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.2.post_attention_norm.weight
+	module.language_model.encoder.layers.1.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.1.post_attention_norm.bias
+	module.language_model.encoder.layers.1.input_norm.weight
+	module.language_model.encoder.layers.0.input_norm.bias
+	module.language_model.encoder.layers.2.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.1.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.1.self_attention.dense.weight
+	module.language_model.encoder.layers.0.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.0.post_attention_norm.weight
+	module.language_model.encoder.layers.3.mlp.dense_4h_to_h.bias
+	module.language_model.encoder.layers.3.post_attention_norm.bias
+	module.language_model.encoder.layers.2.input_norm.weight
+	module.language_model.encoder.layers.0.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.3.mlp.dense_h_to_4h.bias
+	module.language_model.encoder.layers.3.self_attention.dense.weight
+	module.language_model.encoder.layers.3.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.2.self_attention.dense.bias
+	module.language_model.encoder.layers.2.self_attention.query_key_value.bias
+	module.language_model.encoder.layers.1.mlp.dense_4h_to_h.weight
+	module.language_model.encoder.layers.1.post_attention_norm.weight
+	module.language_model.encoder.layers.0.input_norm.weight
+	module.language_model.encoder.layers.3.input_norm.bias
+	module.language_model.encoder.layers.1.mlp.dense_h_to_4h.weight
+	module.language_model.encoder.layers.1.self_attention.query_key_value.weight
+	module.language_model.encoder.layers.0.self_attention.dense.bias
+	module.language_model.encoder.layers.0.self_attention.query_key_value.bias
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/data/wangxuezhu/tripipe/megatron/core/optimizer/optimizer.py:114: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /opt/pytorch/pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  self.dummy_overflow_buf = torch.cuda.IntTensor([0])
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:81: FutureWarning: `torch.distributed._all_gather_base` is a private function and will be deprecated. Please use `torch.distributed.all_gather_into_tensor` instead.
+  return func(*args, **kwargs)
+rank [11]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [13]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [12]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [9]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [15]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [8]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [10]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+rank [14]f, b, w, f_mem, b_mem, w_mem, mem_limit : ([1000], [1000], [1000], [1122304], [0], [-1122304], 4489216)
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:673: UserWarning: When using sequence parallelism it is recommended to set the environment variable CUDA_DEVICE_MAX_CONNECTIONS to 1 for maximum speedup
+  warnings.warn(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/mappings.py:141: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/tensor_parallel/layers.py:502: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+/data/wangxuezhu/tripipe/megatron/core/distributed/param_and_grad_buffer.py:135: FutureWarning: `torch.distributed._reduce_scatter_base` is a private function and will be deprecated. Please use `torch.distributed.reduce_scatter_tensor` instead.
+  self.communication_handle = torch.distributed._reduce_scatter_base(
+rank 1,F-0-0:1774695046.667072,1774695046.7219937
+rank 1,F-1-0:1774695046.737312,1774695046.7922235
+rank 1,F-2-0:1774695046.8061247,1774695046.8615413
+rank 1,F-0-1:1774695047.0116751,1774695047.0678017
+rank 1,F-3-0:1774695047.079605,1774695047.139929
+rank 1,F-1-1:1774695047.1562207,1774695047.2139528
+rank 1,B-0-1:1774695047.335277,1774695047.4274619
+rank 1,F-2-1:1774695047.439751,1774695047.497227
+rank 1,B-1-1:1774695047.5791333,1774695047.6774995
+rank 1,F-3-1:1774695047.6916106,1774695047.7488322
+rank 1,B-2-1:1774695047.8270557,1774695047.925169
+rank 1,B-0-0:1774695047.9410427,1774695048.0313551
+rank 1,B-3-1:1774695048.0748045,1774695048.1696534
+rank 1,B-1-0:1774695048.1841626,1774695048.276979
+rank 1,F-4-0:1774695048.288704,1774695048.3474934
+rank 1,F-5-0:1774695048.358839,1774695048.4180954
+rank 1,B-2-0:1774695048.4315665,1774695048.527522
+rank 1,F-6-0:1774695048.539722,1774695048.5996172
+rank 1,F-7-0:1774695048.611586,1774695048.6695175
+rank 1,B-3-0:1774695048.684754,1774695048.7779632
+rank 1,F-4-1:1774695048.7933464,1774695048.8557801
+rank 1,F-5-1:1774695048.868864,1774695048.9287395
+rank 1,F-6-1:1774695049.010358,1774695049.0662968
+rank 1,B-4-1:1774695049.1549382,1774695049.2482128
+rank 1,F-7-1:1774695049.2607558,1774695049.3182657
+rank 1,B-5-1:1774695049.3969858,1774695049.4886534
+rank 1,B-6-1:1774695049.639832,1774695049.7310438
+rank 1,B-4-0:1774695049.7455206,1774695049.8370256
+rank 1,B-7-1:1774695049.879527,1774695049.9699578
+rank 1,B-5-0:1774695049.9866722,1774695050.0788672
+rank 1,B-6-0:1774695050.204732,1774695050.29591
+rank 1,B-7-0:1774695050.4066868,1774695050.4981782
+[Rank 9] test memory (MB) | allocated: 5154.177734375 | max allocated: 18865.70068359375 | reserved: 5318.0 | max reserved: 19182.0
+[Rank 8] test memory (MB) | allocated: 5154.177734375 | max allocated: 18865.70068359375 | reserved: 5294.0 | max reserved: 19154.0

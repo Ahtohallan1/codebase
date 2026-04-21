@@ -1,0 +1,1738 @@
+[
+  [
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 0.0
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 47.889999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 47.89
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 95.779999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 95.78
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 143.669999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 251.92
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 299.809999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 409.749999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 411.77
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 478.19
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 502.249999
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 522.9399990000001
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 522.94
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 589.36
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 634.109999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 655.029999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 657.05
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 723.47
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 768.219999
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 768.22
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 821.709999
+    },
+    {
+      "type": "F",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 823.73
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "exec_time": 890.15
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 934.899999
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 995.56
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1030.87
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1057.6199989999998
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 1066.18
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 0,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1125.18
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1136.379999
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 1174.63
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 1,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1233.63
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1254.469999
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 1258.44
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 7,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1317.44
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 2,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1352.75
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1369.8399989999998
+    },
+    {
+      "type": "B",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "exec_time": 1377.56
+    },
+    {
+      "type": "W",
+      "stage": 0,
+      "microbatch": 3,
+      "layer_group_idx": 0,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1436.56
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 47.889999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 49.91
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 95.779999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 96.159999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 97.8
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 143.669999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 144.049999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 145.69
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 191.939999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 299.809999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 301.83
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 324.979999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 348.079999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 348.08
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 409.749999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 417.479999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 440.58
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 502.249999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 522.9399990000001
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 524.96
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 525.399999
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 593.359999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 593.36
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 634.109999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 655.029999
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 655.03
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 675.239999
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 691.64
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 760.039999
+    },
+    {
+      "type": "F",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 760.04
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 768.219999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 821.709999
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 821.71
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 890.109999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 902.839999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 934.899999
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "exec_time": 936.92
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 1005.319999
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 1006.32
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1057.6199989999998
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 0,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1057.62
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1060.3699989999998
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 1085.08
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1136.379999
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1136.38
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1180.0699989999998
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 1203.17
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1254.469999
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 1,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1254.47
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1281.93
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1295.439999
+    },
+    {
+      "type": "B",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "exec_time": 1318.54
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1369.8399989999998
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 2,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1369.84
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 6,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1397.3
+    },
+    {
+      "type": "W",
+      "stage": 1,
+      "microbatch": 3,
+      "layer_group_idx": 1,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1433.91
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 96.159999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 119.26
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 144.049999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 165.509999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 167.15
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 191.939999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 213.399999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 215.04
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 260.659999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 261.289999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 263.31
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 324.979999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 348.079999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 353.159999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 355.81
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 417.479999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 417.48
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 445.659999
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT",
+      "chunk": 0,
+      "exec_time": 463.729999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 463.73
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 525.399999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 593.359999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "NEXT",
+      "exec_time": 610.919999
+    },
+    {
+      "type": "F",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 613.57
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 675.239999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 675.24
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 743.639999
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 746.53
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 760.039999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 783.14
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 848.889999
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 851.539999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 851.54
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 890.109999
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 902.839999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 913.21
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 973.889999
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 981.609999
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 0,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 981.61
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 1005.319999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 1009.07
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1060.3699989999998
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "exec_time": 1060.37
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1086.8599989999998
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT",
+      "chunk": 1,
+      "exec_time": 1128.7699989999999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 1128.77
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1180.0699989999998
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1180.07
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "comm_direction": "NEXT",
+      "exec_time": 1241.489999
+    },
+    {
+      "type": "B",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "exec_time": 1244.14
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1295.439999
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 1,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1295.44
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1322.9
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 2,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1359.51
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 5,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1386.97
+    },
+    {
+      "type": "W",
+      "stage": 2,
+      "microbatch": 3,
+      "layer_group_idx": 2,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1433.91
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 165.509999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 168.16
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 213.399999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 214.41
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 260.659999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 260.66
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 261.289999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 306.91
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 353.159999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 353.16
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 399.41
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 445.659999
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "comm_direction": "PREV",
+      "exec_time": 463.729999
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 518.42
+    },
+    {
+      "type": "F",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 564.67
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV",
+      "chunk": 1,
+      "exec_time": 610.919999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 743.639999
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 746.29
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 797.59
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 848.889999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 851.539999
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 871.29
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 922.59
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 973.889999
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 981.609999
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 984.26
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 1035.56
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1086.8599989999998
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1086.86
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "comm_direction": "PREV",
+      "exec_time": 1128.7699989999999
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "exec_time": 1138.89
+    },
+    {
+      "type": "B",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "exec_time": 1190.19
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV",
+      "chunk": 0,
+      "exec_time": 1241.489999
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 0,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1241.49
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1268.95
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 1,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1296.41
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1323.87
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 2,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1351.33
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 4,
+      "chunk": 1,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1378.79
+    },
+    {
+      "type": "W",
+      "stage": 3,
+      "microbatch": 3,
+      "layer_group_idx": 3,
+      "chunk": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": null,
+      "exec_time": 1406.25
+    }
+  ]
+]

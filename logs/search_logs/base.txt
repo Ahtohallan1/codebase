@@ -1,0 +1,12 @@
+Solver time: 0.01091432516237235 seconds
+MB 1 end time: 1383.887
+Solver time: 0.08957958221435547 seconds
+MB 2 end time: 1535.797
+Solver time: 0.1647777557373047 seconds
+MB 3 end time: 1687.707
+Solver time: 0.417205810546875 seconds
+MB 4 end time: 1919.24
+Solver time: 0.9107062816619873 seconds
+MB 5 end time: 2328.223
+Solver time: 2.4030239582061768 seconds
+MB 6 end time: 2628.115

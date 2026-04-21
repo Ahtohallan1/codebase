@@ -1,0 +1,2442 @@
+[
+  [
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "recv_peer_stage": null,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 7,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 0,
+      "recv_peer_stage": 1,
+      "send_peer_stage": null
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "recv_peer_stage": 0,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 6,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "recv_peer_stage": 2,
+      "send_peer_stage": 0
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 1,
+      "comm_direction": "PREV"
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "recv_peer_stage": 1,
+      "send_peer_stage": 3
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 5,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "NEXT"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "recv_peer_stage": 3,
+      "send_peer_stage": 1
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 2,
+      "comm_direction": "PREV"
+    }
+  ],
+  [
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 0,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 1,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 2,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 3,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_FORWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null,
+      "need_recompute": false
+    },
+    {
+      "type": "F",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2,
+      "need_recompute": false
+    },
+    {
+      "type": "SEND_FORWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 4,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 5,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 6,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "RECV_BACKWARD",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "comm_direction": "PREV"
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 1,
+      "layer_group_idx": 4,
+      "recv_peer_stage": 2,
+      "send_peer_stage": null
+    },
+    {
+      "type": "BW",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "recv_peer_stage": null,
+      "send_peer_stage": 2
+    },
+    {
+      "type": "SEND_BACKWARD",
+      "microbatch": 7,
+      "chunk": 0,
+      "layer_group_idx": 3,
+      "comm_direction": "PREV"
+    }
+  ]
+]
